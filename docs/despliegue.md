@@ -12,7 +12,7 @@ git remote add origin https://github.com/erlindagaravito/soporteia.git
 git push -u origin main
 ```
 
-Después, reemplaza `URL-DE-TU-APP` en el `README.md` por la dirección de tu app.
+Después, actualiza en el `README.md` la dirección pública de la app.
 
 ## 2. Streamlit Community Cloud
 

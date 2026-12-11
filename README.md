@@ -3,11 +3,11 @@
 **Machine Learning + RAG + Agente autónomo con herramientas, desplegado en Streamlit**
 
 [![CI](https://github.com/erlindagaravito/soporteia/actions/workflows/ci.yml/badge.svg)](https://github.com/erlindagaravito/soporteia/actions/workflows/ci.yml)
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://URL-DE-TU-APP.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://h4hj57fbdcpyloykeymub5.streamlit.app)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/licencia-MIT-green)
 
-> 🔗 **Demo en vivo:** https://URL-DE-TU-APP.streamlit.app
+> 🔗 **Demo en vivo:** https://h4hj57fbdcpyloykeymub5.streamlit.app
 > 📂 **Repositorio:** https://github.com/erlindagaravito/soporteia
 
 ---
