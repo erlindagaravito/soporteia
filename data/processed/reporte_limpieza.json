@@ -1,0 +1,38 @@
+{
+  "tickets": {
+    "filas_iniciales": 3150,
+    "eliminadas_texto_nulo": 37,
+    "eliminadas_texto_corto": 15,
+    "eliminadas_etiqueta_invalida": 10,
+    "eliminados_duplicados_exactos": 108,
+    "eliminados_duplicados_contenido": 392,
+    "filas_finales": 2588,
+    "distribucion_categoria": {
+      "facturacion": 543,
+      "cuenta": 523,
+      "envios": 513,
+      "soporte_tecnico": 508,
+      "devoluciones": 501
+    },
+    "distribucion_prioridad": {
+      "media": 934,
+      "baja": 875,
+      "alta": 779
+    }
+  },
+  "pedidos": {
+    "filas_iniciales": 412,
+    "eliminadas_campos_invalidos": 0,
+    "eliminados_duplicados": 12,
+    "filas_finales": 400,
+    "distribucion_estado": {
+      "Entregado": 314,
+      "Cancelado": 34,
+      "Devuelto": 32,
+      "En tránsito": 8,
+      "Retrasado": 5,
+      "En preparación": 4,
+      "Enviado": 3
+    }
+  }
+}

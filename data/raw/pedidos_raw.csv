@@ -1,0 +1,413 @@
+id_pedido,cliente,ciudad,producto,cantidad,total_cop,fecha_compra,fecha_entrega_estimada,fecha_entrega_real,estado,transportadora
+PED-10273,Valentina Moreno,Ibagué,teclado mecánico NovaKeys,1,289000,12-10-2026,2026-10-18,2026-10-20,DEVUELTO,Envía
+PED-10056,Sofía Rojas,Neiva,parlante NovaBoom,1,459000,2026-08-17,2026-08-23,2026-08-24,entregado,Envía
+PED-10239,Sofía Vargas,Manizales,monitor NovaView 27,1,$1.199.000,11/11/2026,2026-11-16,,cancelado,TCC
+PED-10034,Luis Torres,Pasto,audífonos NovaSound,1,$349.000,2026-11-29,2026-12-02,,en transito,Servientrega
+PED-10287,Carlos Rojas,Bucaramanga,audífonos NovaSound,1,349000,2026-10-30,2026-11-01,04/11/2026, Entregado,Envía
+PED-10372,Daniela Jiménez,Manizales,portátil NovaBook Pro 16,1,$5.499.000,2026-08-21,2026/08/27,2026-08-30,Entregado,Coordinadora
+PED-10259,Daniela Gómez,Cali,disco SSD NovaDrive 1TB,3,1287000,29/11/2026,2026-12-01,2026-12-04, Entregado,Envía
+PED-10109,Camila López,Medellín,portátil NovaBook 14,2,$5.798.000,05/10/2026,2026-10-09,,CANCELADO,Servientrega
+PED-10254,Mateo Hernández,Ibagué,portátil NovaBook 14,1,"COP 2,899,000",25/09/2026,27/09/2026,2026-09-28,ENTREGADO,Servientrega
+PED-10204,Luis Castro,Cúcuta,disco SSD NovaDrive 1TB,1,$429.000,2026/11/19,21/11/2026,20/11/2026,Entregado,Interrapidisimo
+PED-10031,Laura García,Cúcuta,parlante NovaBoom,2,"COP 918,000",04/08/2026,2026-08-08,2026-08-11,Entregado,Envía
+PED-10263,Mateo Rodríguez,Santa Marta,tablet NovaTab 11,1,$1.649.000,2026-08-17,19/08/2026,2026-08-22,Devuelto,TCC
+PED-10361,Luis Gómez,Santa Marta,portátil NovaBook 14,2,$5.798.000,2026-09-15,18/09/2026,2026-09-21, Entregado,TCC
+PED-10083,Felipe Martínez,Neiva,parlante NovaBoom,1,$459.000,2026-11-11,2026-11-14,2026-11-16,Entregado,Servientrega
+PED-10074,Felipe Rodríguez,Pasto,disco SSD NovaDrive 1TB,1,$429.000,2026-08-06,2026-08-10,2026-08-13,devuelto,Interrapidisimo
+PED-10057,Laura Martínez,Cali,portátil NovaBook Pro 16,1,$5.499.000,2026-08-11,2026-08-13,12-08-2026,Entregado,Interrapidisimo
+PED-10308,Santiago Vargas,Medellín,smartwatch NovaFit,1,699000,2026-12-06,12-12-2026,,ENVIADO ,Envía
+PED-10290,Mateo Rojas,Bucaramanga,mouse inalámbrico NovaClick,1,$119.000,02/12/2026,2026-12-05,2026-12-06,entregado,Servientrega
+PED-10312,Luis Rodríguez,Bucaramanga,celular Nova X7 Ultra,1,3799000,2026-08-12,2026-08-14,16/08/2026, Entregado,Servientrega
+PED-10080,Laura Rodríguez,medellín ,portátil NovaBook 14,1,2899000,2026-10-13,2026-10-17,2026-10-18, Entregado,Envía
+PED-10383,Paula Jiménez,Santa Marta,monitor NovaView 27,1,$1.199.000,04/11/2026,07-11-2026,,CANCELADO,Servientrega
+PED-10010,Valentina Vargas,Cúcuta,celular Nova X7 Ultra,1,$3.799.000,2026-11-07,2026-11-13,2026-11-15,ENTREGADO,TCC
+PED-10010,Valentina Vargas,Cúcuta,celular Nova X7 Ultra,1,$3.799.000,2026-11-07,2026-11-13,2026-11-15,ENTREGADO,TCC
+PED-10071,Juan Jiménez,Neiva,parlante NovaBoom,1,459000,2026-12-02,06/12/2026,2026-12-06, Entregado,Servientrega
+PED-10221,Laura Ortiz,Manizales,cargador rápido NovaPower,1,99000,03/12/2026,2026-12-09,,retrasado,Servientrega
+PED-10114,Santiago Martínez,barranquilla ,monitor NovaView 27,1,1199000,2026-12-05,11/12/2026,,En tránsito,Coordinadora
+PED-10362,Felipe Jiménez,Cúcuta,mouse inalámbrico NovaClick,1,119000,2026-10-23,2026/10/26,2026-10-25,entregado,Coordinadora
+PED-10358,Camila Ortiz,Cúcuta,tablet NovaTab 11,1,1649000,2026-08-10,2026-08-16,,Cancelado,Servientrega
+PED-10392,Daniela Hernández,Santa Marta,router NovaNet AX3000,1,549000.00,2026-08-01,2026-08-03,02/08/2026,ENTREGADO,Servientrega
+PED-10185,Valentina Vargas,Bucaramanga,router NovaNet AX3000,1,"COP 549,000",2026-09-18,2026/09/24,2026-09-25,entregado,Coordinadora
+PED-10095,Felipe Jiménez,Barranquilla,monitor NovaView 27,1,1199000,01/11/2026,2026-11-04,2026-11-03,Entregado,Interrapidisimo
+PED-10181,Laura Martínez,Cúcuta,celular Nova X7 Ultra,1,"COP 3,799,000",2026-10-24,2026-10-30,01-11-2026,ENTREGADO,Coordinadora
+PED-10079,Diego Ortiz,Cúcuta,audífonos NovaSound,1,349000,06/10/2026,2026-10-09,2026-10-12,entregado,Coordinadora
+PED-10306,Valentina Rojas,Bucaramanga,cámara web NovaCam HD,1,239000,2026-12-02,2026-12-07,,cancelado,Envía
+PED-10285,Juan Rodríguez,Neiva,audífonos NovaSound,1,$349.000,06/12/2026,09/12/2026,,En tránsito,TCC
+PED-10319,Valentina García,Pasto,disco SSD NovaDrive 1TB,2,858000.00,11/09/2026,2026-09-16,,CANCELADO,Servientrega
+PED-10311,Santiago Martínez,Cali,cámara web NovaCam HD,1,"COP 239,000",08/12/2026,12-12-2026,,Preparando,
+PED-10127,Camila Moreno,Ibagué,smartwatch NovaFit,1,699000,2026-11-15,2026-11-21,2026-11-22, Entregado,TCC
+PED-10016,Diego Torres,Barranquilla,router NovaNet AX3000,1,549000,2026-08-12,2026/08/14,2026-08-14,ENTREGADO,Envía
+ped10357,Luis Vargas,Ibagué,mouse inalámbrico NovaClick,1,119000,2026-09-30,2026-10-02,2026-10-04,entregado,Coordinadora
+PED-10001,Daniela Rodríguez,Bogotá,celular Nova X5,1,$1.299.000,2026-10-29,2026-11-04,2026-11-04,ENTREGADO,TCC
+PED-10182,Felipe Ortiz,Pereira,router NovaNet AX3000,1,549000,2026-11-28,01/12/2026,,Retrasado,Servientrega
+PED-10336,Luis Torres,Neiva,disco SSD NovaDrive 1TB,1,429000.00,2026-10-08,12/10/2026,2026-10-15,entregado,Servientrega
+ped10245,Carlos Vargas,Pereira,cámara web NovaCam HD,1,$239.000,2026-12-04,2026-12-07,2026/12/10,Entregado,Interrapidisimo
+PED-10338,Andrés López,Bucaramanga,tablet NovaTab 11,1,1649000,2026-10-11,16/10/2026,,cancelado,TCC
+PED-10355,Mateo Ramírez,Santa Marta,cargador rápido NovaPower,1,$99.000,2026-09-04,2026-09-10,,Cancelado,Coordinadora
+PED-10073,Paula Rojas,Bucaramanga,mouse inalámbrico NovaClick,1,119000,30/10/2026,2026-11-02,2026/11/02, Entregado,Interrapidisimo
+PED-10091,Paula Rodríguez,Cartagena,router NovaNet AX3000,1,$549.000,30/10/2026,04-11-2026,2026-11-03,entregado,Servientrega
+PED-10115,Luis Rojas,Pereira,portátil NovaBook Pro 16,1,5499000,2026-08-13,17/08/2026,2026-08-18,Devuelto,TCC
+PED-10095,Felipe Jiménez,Barranquilla,monitor NovaView 27,1,1199000,01/11/2026,2026-11-04,2026-11-03,Entregado,Interrapidisimo
+PED-10272,Valentina Hernández,Neiva,celular Nova X5,1,1299000,2026-11-01,2026-11-03,03-11-2026,Entregado,Interrapidisimo
+PED-10400,Ana Torres,Pereira,celular Nova X5,1,$1.299.000,03/08/2026,2026-08-06,2026-08-06, Entregado,Interrapidisimo
+PED-10094,Daniela Gómez,Pereira,portátil NovaBook 14,1,2899000,2026-11-06,2026-11-11,13/11/2026,devuelto,Servientrega
+PED-10043,Mateo García,Cali,cargador rápido NovaPower,1,99000,06/09/2026,2026-09-10,2026-09-10,entregado,Envía
+PED-10174,Andrés Gómez,Bucaramanga,teclado mecánico NovaKeys,1,289000,2026-10-18,2026-10-22,22/10/2026, Entregado,Interrapidisimo
+PED-10141,Ana Moreno,Pasto,mouse inalámbrico NovaClick,1,"COP 119,000",2026-09-28,2026/10/04,2026/10/05,entregado,Interrapidisimo
+PED-10040,Sofía Hernández,Santa Marta,smartwatch NovaFit,1,$699.000,2026-09-14,2026-09-18,18/09/2026, Entregado,TCC
+ped10210,Felipe López,Pasto,celular Nova X7 Ultra,1,3799000,2026-08-20,2026-08-22,2026/08/22,entregado,Envía
+PED-10026,Laura Gómez,Medellín,celular Nova X7 Ultra,3,$11.397.000,2026-09-17,21/09/2026,2026-09-21,Entregado,Envía
+PED-10156,Felipe Gómez,Pasto,monitor NovaView 27,1,1199000,2026-11-15,2026-11-20,2026-11-22, Entregado,Envía
+PED-10196,Santiago Hernández,Manizales,celular Nova X7 Ultra,1,"COP 3,799,000",2026/08/22,28/08/2026,2026-08-28,entregado,Envía
+PED-10138,Carlos Gómez,Barranquilla,celular Nova X5,3,3897000,03-12-2026,07/12/2026,2026-12-09, Entregado,Interrapidisimo
+PED-10078,Laura Rojas,Pasto,monitor NovaView 27,1,1199000.00,2026/09/21,2026/09/27,2026-09-26,devuelto,Envía
+PED-10230,María Rodríguez,Santa Marta,celular Nova X5,1,1299000,2026-09-01,2026/09/07,2026-09-09,Entregado,Interrapidisimo
+PED-10023,Sofía García,Bogotá,cargador rápido NovaPower,1,99000.00,03/12/2026,2026/12/07,2026-12-08,Entregado,Envía
+PED-10047,Paula Moreno,Santa Marta,audífonos NovaSound,1,$349.000,2026-12-07,2026-12-10,2026-12-10,entregado,TCC
+PED-10077,Juan Gómez,Cúcuta,monitor NovaView 27,1,"COP 1,199,000",2026-10-10,2026-10-12,2026-10-12,entregado,TCC
+ped10322,Ana Rodríguez,Barranquilla,router NovaNet AX3000,1,549000.00,16/08/2026,2026-08-19,2026-08-20,Entregado,TCC
+ped10210,Felipe López,Pasto,celular Nova X7 Ultra,1,3799000,2026-08-20,2026-08-22,2026/08/22,entregado,Envía
+PED-10149,Carlos Castro,Santa Marta,router NovaNet AX3000,1,549000,2026/11/03,2026-11-05,07/11/2026,Entregado,Servientrega
+PED-10058,María Rojas,Barranquilla,disco SSD NovaDrive 1TB,2,858000.00,25/08/2026,2026-08-27,26/08/2026, Entregado,Envía
+PED-10267,Ana Martínez,Bucaramanga,disco SSD NovaDrive 1TB,2,$858.000,2026-09-10,2026/09/15,2026-09-15,Entregado,Interrapidisimo
+PED-10025,Daniela Ortiz,Bogotá,celular Nova X5,1,$1.299.000,2026/11/01,05/11/2026,,cancelado,Servientrega
+PED-10018,Sofía Torres,bogotá ,audífonos NovaSound,1,349000,2026-12-03,2026-12-09,2026-12-10,entregado,Interrapidisimo
+PED-10389,Felipe López,Santa Marta,portátil NovaBook Pro 16,1,5499000,2026-11-29,03/12/2026,2026-12-05, Entregado,Coordinadora
+PED-10391,Valentina Rojas,Cali,monitor NovaView 27,1,1199000,2026-11-02,08-11-2026,07/11/2026,Entregado,Envía
+PED-10032,Diego Ortiz,Cartagena,celular Nova X5,1,1299000,2026-09-27,29/09/2026,29/09/2026, Entregado,Servientrega
+PED-10282,Ana Vargas,Pasto,audífonos NovaSound,1,$349.000,08/11/2026,2026-11-14,,CANCELADO,Envía
+ped10154,Sofía Ramírez,Bogotá,audífonos NovaSound,1,349000.00,2026/12/09,2026-12-14,,EN PREPARACION,
+PED-10199,Ana Gómez,Medellín,celular Nova X7 Ultra,2,7598000,2026-11-26,30/11/2026,2026-11-30, Entregado,Coordinadora
+ped10085,María López,Cúcuta,cámara web NovaCam HD,1,239000.00,2026-10-19,2026/10/23,25/10/2026,Entregado,Servientrega
+PED-10330,Juan López,bucaramanga ,cámara web NovaCam HD,2,$478.000,2026-11-01,2026-11-04,2026-11-06,Entregado,Coordinadora
+ped10173,Mateo Jiménez,Cúcuta,audífonos NovaSound,1,349000,2026/09/03,09/09/2026,2026-09-09,Entregado,Interrapidisimo
+PED-10006,Sofía Castro,Cúcuta,router NovaNet AX3000,2,1098000,2026/11/03,2026-11-08,2026-11-07,entregado,Interrapidisimo
+PED-10046,Luis Rojas,Neiva,celular Nova X7 Ultra,1,3799000,02/08/2026,2026-08-04,2026-08-05,ENTREGADO,Interrapidisimo
+PED-10281,Andrés López,Medellín,audífonos NovaSound,1,349000,01-11-2026,06/11/2026,2026-11-06,entregado,Envía
+PED-10393,María Torres,Medellín,cámara web NovaCam HD,1,$239.000,2026-09-15,17-09-2026,17/09/2026,ENTREGADO,Envía
+PED-10119,Luis García,Santa Marta,portátil NovaBook 14,1,2899000,2026-08-17,2026-08-20,19/08/2026,Devuelto,Coordinadora
+PED-10381,Camila García,Neiva,tablet NovaTab 11,1,1649000,28-10-2026,2026-11-03,05-11-2026,ENTREGADO,Servientrega
+PED-10240,Santiago Torres,Manizales,celular Nova X7 Ultra,1,$3.799.000,2026-11-26,2026-11-28,01/12/2026,ENTREGADO,Envía
+PED-10295,Andrés Torres,Pasto,cargador rápido NovaPower,1,99000,2026-11-30,2026-12-03,2026-12-03,entregado,TCC
+PED-10004,María Gómez,Cali,tablet NovaTab 11,1,1649000,2026-09-23,2026-09-27,2026-09-28,DEVUELTO,Coordinadora
+PED-10019,Daniela Castro,Pereira,parlante NovaBoom,1,459000,2026-08-03,2026-08-08,,CANCELADO,Coordinadora
+PED-10117,Paula Ramírez,Ibagué,celular Nova X7 Ultra,1,3799000.00,2026-12-01,2026-12-03,2026-12-04,entregado,Interrapidisimo
+PED-10061,María Jiménez,Santa Marta,cámara web NovaCam HD,1,239000,2026-10-23,25/10/2026,26/10/2026,Entregado,Interrapidisimo
+PED-10324,Luis Castro,Medellín,smartwatch NovaFit,1,699000,2026-09-20,23-09-2026,2026-09-24,Devuelto,TCC
+PED-10399,Diego Castro,Cali,mouse inalámbrico NovaClick,1,119000,11/11/2026,2026-11-15,15/11/2026,entregado,TCC
+PED-10064,Andrés Vargas,Neiva,audífonos NovaSound,1,349000,2026/11/15,20/11/2026,2026-11-22,ENTREGADO,TCC
+ped10382,Camila Gómez,Pasto,portátil NovaBook 14,3,"COP 8,697,000",2026-11-09,2026/11/11,2026-11-14, Entregado,Coordinadora
+PED-10194,María Castro,Bucaramanga,teclado mecánico NovaKeys,1,289000.00,2026-11-09,2026-11-14,2026-11-16,entregado,Coordinadora
+PED-10111,Carlos Jiménez,Cartagena,audífonos NovaSound,2,698000,21/08/2026,2026-08-23,2026/08/25, Entregado,TCC
+PED-10305,Andrés López,Cali,disco SSD NovaDrive 1TB,1,429000,09/10/2026,14/10/2026,2026-10-13,entregado,Coordinadora
+PED-10220,Sofía Moreno,Ibagué,teclado mecánico NovaKeys,1,289000,2026/11/19,2026-11-24,2026-11-26,entregado,Coordinadora
+PED-10105,Diego Torres,Bogotá,cámara web NovaCam HD,1,239000.00,2026-09-15,2026-09-17,2026-09-18,Entregado,Coordinadora
+PED-10288,Mateo Gómez,Cartagena,disco SSD NovaDrive 1TB,1,429000.00,2026-11-30,04/12/2026,2026-12-03, Entregado,Envía
+PED-10211,Diego Martínez,Medellín,disco SSD NovaDrive 1TB,1,429000,2026-12-01,2026-12-05,2026-12-05,entregado,Interrapidisimo
+PED-10238,Ana Rodríguez,Bogotá,monitor NovaView 27,1,$1.199.000,03/10/2026,07/10/2026,2026-10-10,entregado,Servientrega
+PED-10232,Carlos Jiménez,Cali,celular Nova X7 Ultra,1,$3.799.000,2026/10/26,28-10-2026,2026-10-29,DEVUELTO,Interrapidisimo
+PED-10102,Mateo Castro,Medellín,cámara web NovaCam HD,1,239000,2026-11-03,2026-11-05,2026-11-08,ENTREGADO,Interrapidisimo
+PED-10246,Juan Ortiz,Barranquilla,teclado mecánico NovaKeys,1,$289.000,2026-11-03,2026-11-08,09-11-2026,Entregado,Envía
+PED-10030,Daniela Hernández,Cartagena,celular Nova X7 Ultra,1,3799000,2026-09-04,06/09/2026,06/09/2026, Entregado,Coordinadora
+PED-10132,Paula Castro,Pasto,parlante NovaBoom,1,$459.000,2026-09-06,2026-09-10,2026-09-13,entregado,TCC
+PED-10385,Laura García,Bogotá,disco SSD NovaDrive 1TB,1,429000.00,2026-12-05,2026-12-07,2026-12-08,Entregado,TCC
+PED-10266,Felipe Ramírez,Santa Marta,disco SSD NovaDrive 1TB,1,429000,2026-08-06,2026/08/08,,cancelado,Envía
+PED-10228,Andrés López,Cúcuta,teclado mecánico NovaKeys,1,$289.000,2026-11-26,2026-12-02,05/12/2026, Entregado,Interrapidisimo
+PED-10076,Carlos Rodríguez,Medellín,monitor NovaView 27,1,$1.199.000,2026-09-20,2026-09-23,2026-09-25,devuelto,Servientrega
+PED-10125,Paula Moreno,Santa Marta,parlante NovaBoom,1,459000,2026-11-06,2026-11-11,2026-11-13,ENTREGADO,Coordinadora
+PED-10133,Valentina Vargas,Pereira,mouse inalámbrico NovaClick,1,$119.000,21/09/2026,2026-09-24,2026-09-24, Entregado,Coordinadora
+PED-10017,Felipe Vargas,Pereira,teclado mecánico NovaKeys,1,$289.000,13/09/2026,2026-09-17,16/09/2026,ENTREGADO,Coordinadora
+PED-10067,Paula Vargas,Barranquilla,portátil NovaBook Pro 16,1,$5.499.000,2026-11-27,2026/11/29,2026-12-01,entregado,Coordinadora
+PED-10158,Ana Moreno,Cali,cargador rápido NovaPower,2,198000,2026/10/23,2026-10-26,2026-10-29,ENTREGADO,Coordinadora
+PED-10008,Laura Ramírez,Cúcuta,smartwatch NovaFit,1,699000,2026-11-27,2026-11-29,,RETRASADO,Interrapidisimo
+ped10142,Paula Rojas,Ibagué,router NovaNet AX3000,1,$549.000,2026-10-20,2026-10-22,2026-10-21,devuelto,Coordinadora
+PED-10020,Sofía Vargas,Pasto,portátil NovaBook Pro 16,1,5499000,2026-10-25,27/10/2026,2026-10-26,ENTREGADO,TCC
+PED-10343,Luis García,Pasto,celular Nova X5,2,2598000,2026-11-02,04/11/2026,04-11-2026,ENTREGADO,Coordinadora
+PED-10366,María Ortiz,Manizales,disco SSD NovaDrive 1TB,2,$858.000,26/10/2026,2026-11-01,2026-11-04,Devuelto,TCC
+PED-10398,Camila Ramírez,Bucaramanga,portátil NovaBook 14,1,2899000,2026/12/06,2026-12-09,2026-12-08, Entregado,Envía
+PED-10303,Sofía Ortiz,Cúcuta,monitor NovaView 27,1,$1.199.000,2026-10-05,09/10/2026,2026/10/10,ENTREGADO,Coordinadora
+PED-10195,Luis López,Pereira,disco SSD NovaDrive 1TB,1,429000.00,2026-09-14,2026-09-19,2026-09-20,ENTREGADO,Envía
+ped10363,Paula Rojas,Cartagena,cámara web NovaCam HD,1,"COP 239,000",2026-12-09,2026-12-14,,EN PREPARACION,
+PED-10166,Laura López,Neiva,parlante NovaBoom,1,459000,2026-10-30,2026-11-05,2026-11-05,ENTREGADO,TCC
+PED-10110,Andrés Torres,Medellín,portátil NovaBook 14,1,"COP 2,899,000",2026-08-04,07/08/2026,2026/08/08,Entregado,Coordinadora
+PED-10169,Carlos Torres,Medellín,teclado mecánico NovaKeys,1,$289.000,25-11-2026,2026-12-01,,Cancelado,Coordinadora
+PED-10223,Andrés Jiménez,Neiva,monitor NovaView 27,1,1199000,2026-10-12,2026-10-18,2026-10-18,Entregado,Servientrega
+PED-10146,María Hernández,Bucaramanga,smartwatch NovaFit,2,"COP 1,398,000",2026-10-27,2026-10-29,31/10/2026,entregado,Interrapidisimo
+PED-10275,Sofía López,Pereira,monitor NovaView 27,1,1199000,2026-11-29,2026-12-05,,EN TRANSITO,Servientrega
+PED-10084,Valentina Ramírez,Cartagena,celular Nova X7 Ultra,1,3799000.00,17/08/2026,2026-08-22,2026-08-24, Entregado,TCC
+PED-10234,Daniela Torres,Cartagena,mouse inalámbrico NovaClick,1,119000,2026-08-30,2026-09-04,2026-09-04, Entregado,Interrapidisimo
+PED-10153,Paula Rodríguez,Cali,router NovaNet AX3000,1,"COP 549,000",04/08/2026,2026/08/10,13/08/2026,devuelto,Interrapidisimo
+PED-10075,Sofía Hernández,Cartagena,teclado mecánico NovaKeys,1,289000,26/09/2026,28/09/2026,2026-09-30,entregado,Envía
+PED-10209,Paula Moreno,Pasto,portátil NovaBook 14,1,2899000,2026-09-10,2026/09/16,2026-09-18,ENTREGADO,TCC
+PED-10120,María López,Cúcuta,disco SSD NovaDrive 1TB,1,429000,2026-11-12,2026/11/16,2026-11-16, Entregado,Envía
+PED-10267,Ana Martínez,Bucaramanga,disco SSD NovaDrive 1TB,2,$858.000,2026-09-10,2026/09/15,2026-09-15,Entregado,Interrapidisimo
+PED-10335,Sofía Ramírez,Medellín,celular Nova X5,1,$1.299.000,05/12/2026,2026-12-07,2026-12-07,Entregado,Servientrega
+PED-10395,Andrés López,Bogotá,router NovaNet AX3000,1,"COP 549,000",2026-09-01,06-09-2026,2026-09-07, Entregado,Servientrega
+PED-10353,Luis Ramírez,Cali,teclado mecánico NovaKeys,1,289000.00,2026-10-09,2026-10-13,14/10/2026,ENTREGADO,Interrapidisimo
+PED-10318,Luis Vargas,Barranquilla,audífonos NovaSound,1,349000,2026-11-26,2026-11-30,2026/11/30,entregado,Envía
+PED-10037,Juan Vargas,Santa Marta,smartwatch NovaFit,1,699000,29/10/2026,03/11/2026,03/11/2026,DEVUELTO,Interrapidisimo
+PED-10140,Laura Ortiz,Ibagué,smartwatch NovaFit,1,$699.000,2026-11-28,2026-12-03,,CANCELADO,Interrapidisimo
+PED-10302,Luis Rojas,Bucaramanga,celular Nova X7 Ultra,1,3799000,2026/08/04,2026/08/09,,CANCELADO,Envía
+PED-10177,Mateo Rojas,Neiva,router NovaNet AX3000,1,549000,2026-12-03,2026/12/06,2026-12-05,Entregado,Envía
+PED-10229,Camila López,pereira ,disco SSD NovaDrive 1TB,1,429000,2026-08-27,2026-08-31,2026-09-01,ENTREGADO,TCC
+PED-10330,Juan López,bucaramanga ,cámara web NovaCam HD,2,$478.000,2026-11-01,2026-11-04,2026-11-06,Entregado,Coordinadora
+PED-10060,Diego Gómez,Cali,monitor NovaView 27,1,1199000.00,2026-10-24,2026-10-30,29/10/2026, Entregado,Interrapidisimo
+PED-10112,Felipe Torres,Manizales,parlante NovaBoom,1,459000,2026-10-17,2026-10-21,,cancelado,TCC
+ped10375,Mateo García,medellín ,router NovaNet AX3000,1,549000,2026-11-23,2026-11-27,2026-11-30, Entregado,Interrapidisimo
+PED-10193,Laura Rodríguez,Bucaramanga,router NovaNet AX3000,1,549000,2026-10-07,2026-10-10,2026-10-12,ENTREGADO,Servientrega
+PED-10007,Sofía Jiménez,Santa Marta,audífonos NovaSound,1,349000.00,2026-08-26,2026-08-29,,Cancelado,Envía
+PED-10298,Diego Gómez,Bogotá,router NovaNet AX3000,1,549000,2026/10/25,2026-10-27,26-10-2026,ENTREGADO,Coordinadora
+PED-10284,Paula Vargas,Bogotá,cámara web NovaCam HD,1,239000.00,2026-08-08,14/08/2026,2026-08-16,ENTREGADO,TCC
+PED-10159,Laura Ramírez,Santa Marta,portátil NovaBook Pro 16,1,$5.499.000,2026-10-04,2026-10-07,06-10-2026,Entregado,Coordinadora
+PED-10151,Santiago Gómez,Medellín,portátil NovaBook 14,1,$2.899.000,2026-12-08,2026-12-14,,Enviado,TCC
+PED-10011,Ana Rodríguez,Medellín,cámara web NovaCam HD,1,$239.000,22/08/2026,2026/08/25,27/08/2026,Entregado,Coordinadora
+PED-10203,Camila Martínez,Cartagena,tablet NovaTab 11,2,$3.298.000,07/11/2026,2026-11-13,2026-11-13,ENTREGADO,TCC
+PED-10104,Daniela García,Neiva,audífonos NovaSound,1,349000,2026-11-15,2026/11/21,23-11-2026,entregado,TCC
+PED-10082,Luis Rojas,Cali,cámara web NovaCam HD,2,$478.000,30/09/2026,2026/10/06,2026-10-06,entregado,Interrapidisimo
+PED-10384,Camila Castro,Bogotá,teclado mecánico NovaKeys,1,"COP 289,000",2026-11-26,01/12/2026,03/12/2026, Entregado,TCC
+PED-10291,Andrés Rojas,Manizales,mouse inalámbrico NovaClick,1,$119.000,2026-09-04,2026-09-06,07/09/2026,ENTREGADO,Envía
+PED-10168,Mateo Rodríguez,Manizales,portátil NovaBook Pro 16,1,5499000.00,2026-08-23,2026-08-27,2026-08-27,ENTREGADO,Interrapidisimo
+PED-10387,María Jiménez,Cali,celular Nova X5,2,2598000.00,2026-08-01,2026-08-03,05/08/2026,ENTREGADO,Coordinadora
+PED-10219,Sofía García,Cartagena,cargador rápido NovaPower,1,99000,2026-10-16,2026-10-19,2026/10/19, Entregado,TCC
+PED-10359,Ana Martínez,Bogotá,celular Nova X5,1,1299000,10/09/2026,2026-09-15,2026-09-18,DEVUELTO,Coordinadora
+PED-10178,Ana Jiménez,Bogotá,cargador rápido NovaPower,1,99000,2026-10-19,2026-10-25,2026/10/27,ENTREGADO,Interrapidisimo
+PED-10176,Felipe Rodríguez,Bucaramanga,parlante NovaBoom,1,459000,2026-12-03,05/12/2026,2026-12-07,entregado,TCC
+PED-10090,Juan Martínez,Bucaramanga,cargador rápido NovaPower,1,$99.000,2026-08-26,2026/09/01,2026-08-31,Entregado,Envía
+PED-10339,Valentina López,Ibagué,celular Nova X7 Ultra,1,3799000,2026-08-23,2026-08-27,2026-08-29,ENTREGADO,Interrapidisimo
+PED-10164,Daniela García,Medellín,portátil NovaBook Pro 16,2,10998000,2026/08/30,2026-09-03,2026-09-05,entregado,Envía
+PED-10148,María Hernández,Bucaramanga,celular Nova X7 Ultra,2,$7.598.000,2026-11-23,2026-11-28,28/11/2026, Entregado,TCC
+PED-10327,Paula Torres,Bucaramanga,cámara web NovaCam HD,1,$239.000,2026/10/30,2026-11-04,2026-11-05,DEVUELTO,TCC
+PED-10093,Juan Jiménez,Barranquilla,celular Nova X7 Ultra,1,$3.799.000,2026-12-07,2026-12-10,10/12/2026, Entregado,TCC
+PED-10070,Juan López,Pereira,audífonos NovaSound,1,$349.000,2026-09-14,2026-09-17,17/09/2026, Entregado,Interrapidisimo
+PED-10124,Paula Torres,Manizales,teclado mecánico NovaKeys,1,289000,2026-11-19,2026-11-25,25-11-2026,Entregado,Envía
+PED-10097,Carlos Moreno,Cúcuta,portátil NovaBook Pro 16,1,$5.499.000,09/09/2026,2026-09-11,2026-09-13,DEVUELTO,TCC
+PED-10144,Felipe Rojas,Manizales,celular Nova X5,1,1299000.00,01/10/2026,04-10-2026,03/10/2026, Entregado,TCC
+PED-10390,Juan López,Pasto,disco SSD NovaDrive 1TB,1,429000,2026-11-26,30/11/2026,2026/11/29, Entregado,Interrapidisimo
+PED-10098,Laura Rodríguez,Bogotá,portátil NovaBook Pro 16,2,10998000,2026-09-26,2026-10-02,,CANCELADO,Interrapidisimo
+PED-10371,Andrés Martínez,Cartagena,portátil NovaBook 14,2,5798000,2026-08-15,17/08/2026,,CANCELADO,Interrapidisimo
+PED-10069,Santiago López,Bucaramanga,cargador rápido NovaPower,1,99000.00,2026/10/10,2026-10-12,2026-10-11,entregado,TCC
+PED-10024,Diego Hernández,Barranquilla,portátil NovaBook Pro 16,1,$5.499.000,2026-10-15,2026-10-18,21-10-2026, Entregado,Servientrega
+PED-10038,Carlos Martínez,Medellín,celular Nova X7 Ultra,2,$7.598.000,2026-11-02,2026-11-08,2026/11/10,entregado,Interrapidisimo
+PED-10145,Sofía Castro,Bogotá,portátil NovaBook Pro 16,1,5499000,2026-10-02,2026/10/08,2026-10-09,Entregado,Envía
+PED-10123,María Moreno,Cali,cargador rápido NovaPower,1,99000,2026-11-08,2026-11-10,12-11-2026,ENTREGADO,TCC
+PED-10211,Diego Martínez,Medellín,disco SSD NovaDrive 1TB,1,429000,2026-12-01,2026-12-05,2026-12-05,entregado,Interrapidisimo
+PED-10183,Juan Rodríguez,Pereira,cargador rápido NovaPower,1,99000,26/11/2026,29/11/2026,2026/11/28,entregado,Envía
+PED-10068,Santiago Martínez,Cartagena,tablet NovaTab 11,1,1649000.00,14/09/2026,2026-09-19,2026-09-21,ENTREGADO,Interrapidisimo
+PED-10197,Juan Gómez,Santa Marta,monitor NovaView 27,1,$1.199.000,2026-08-02,05/08/2026,2026-08-06,DEVUELTO,Interrapidisimo
+PED-10226,Laura Moreno,Bogotá,cargador rápido NovaPower,2,198000,2026-11-01,2026-11-07,,Cancelado,Coordinadora
+PED-10325,Sofía Hernández,Pasto,celular Nova X7 Ultra,2,7598000,04/08/2026,10/08/2026,,cancelado,TCC
+PED-10328,Laura López,Barranquilla,portátil NovaBook 14,1,2899000.00,2026-08-05,2026/08/07,2026-08-08,devuelto,Envía
+PED-10351,Valentina Torres,Neiva,celular Nova X5,1,$1.299.000,2026-09-06,09/09/2026,2026-09-09,ENTREGADO,Servientrega
+PED-10126,Mateo Ortiz,Pereira,teclado mecánico NovaKeys,1,289000.00,2026-08-01,2026-08-03,06/08/2026,Entregado,TCC
+PED-10147,Carlos García,Neiva,tablet NovaTab 11,1,"COP 1,649,000",2026-10-05,09/10/2026,2026-10-11,ENTREGADO,Servientrega
+PED-10249,Mateo Hernández,Bucaramanga,router NovaNet AX3000,2,1098000,2026/08/11,2026-08-15,14/08/2026,ENTREGADO,Envía
+PED-10087,Diego Vargas,Cúcuta,monitor NovaView 27,1,$1.199.000,2026-08-01,2026-08-07,2026-08-10, Entregado,Coordinadora
+PED-10347,Carlos Castro,Pereira,smartwatch NovaFit,1,699000,08/10/2026,2026-10-12,2026-10-14,entregado,Coordinadora
+PED-10224,Andrés Rojas,Manizales,smartwatch NovaFit,1,$699.000,2026-11-06,2026-11-11,2026-11-12,Entregado,Envía
+PED-10348,Felipe López,Cali,cargador rápido NovaPower,1,$99.000,2026-09-28,2026-10-02,2026-10-02,ENTREGADO,Interrapidisimo
+PED-10212,María López,Barranquilla,audífonos NovaSound,1,349000,2026-11-06,2026-11-12,2026-11-14,Devuelto,TCC
+PED-10337,Valentina García,Cúcuta,parlante NovaBoom,1,459000,2026-10-02,2026-10-04,07-10-2026,ENTREGADO,Servientrega
+PED-10313,Sofía Martínez,Manizales,parlante NovaBoom,1,459000,2026-09-17,22/09/2026,21/09/2026,Entregado,Envía
+PED-10184,Felipe García,Cali,parlante NovaBoom,3,1377000,2026-11-02,2026-11-07,06/11/2026,entregado,Coordinadora
+PED-10332,María Hernández,Barranquilla,portátil NovaBook 14,1,2899000.00,2026-08-18,2026-08-24,,cancelado,Interrapidisimo
+PED-10299,Luis Vargas,Bogotá,celular Nova X7 Ultra,1,3799000,2026-09-03,06/09/2026,2026-09-09,Entregado,Servientrega
+PED-10388,Laura Castro,Bogotá,celular Nova X5,1,1299000,2026-11-24,2026/11/26,2026-11-29,ENTREGADO,Envía
+PED-10292,Andrés Jiménez,Cartagena,teclado mecánico NovaKeys,1,289000.00,06/08/2026,2026-08-11,10/08/2026, Entregado,Interrapidisimo
+PED-10130,Daniela Hernández,Cúcuta,cargador rápido NovaPower,1,$99.000,2026-11-09,2026-11-13,2026-11-14, Entregado,Envía
+PED-10039,María Gómez,Cali,cámara web NovaCam HD,1,239000,2026-08-29,2026-08-31,03/09/2026,ENTREGADO,TCC
+PED-10012,Andrés García,Manizales,celular Nova X7 Ultra,1,3799000,2026-09-29,04/10/2026,2026-10-04, Entregado,TCC
+PED-10279,Valentina Hernández,Neiva,tablet NovaTab 11,1,1649000,2026-10-25,28/10/2026,2026-10-31, Entregado,Servientrega
+PED-10186,Camila Moreno,Bucaramanga,router NovaNet AX3000,1,549000,2026-10-23,2026-10-25,26/10/2026,ENTREGADO,Envía
+PED-10235,Valentina Vargas,Santa Marta,tablet NovaTab 11,2,3298000,2026-10-08,2026-10-10,10-10-2026,Entregado,Envía
+PED-10113,Andrés Ortiz,Ibagué,portátil NovaBook 14,2,$5.798.000,2026-10-15,2026-10-20,2026/10/23,entregado,Coordinadora
+PED-10180,Valentina Ortiz,Pereira,disco SSD NovaDrive 1TB,3,$1.287.000,2026-12-05,2026-12-10,2026-12-10, Entregado,Servientrega
+PED-10300,Carlos Ortiz,Manizales,audífonos NovaSound,1,349000,2026-10-13,2026-10-18,2026-10-18,DEVUELTO,Envía
+PED-10278,Daniela Hernández,Cali,portátil NovaBook Pro 16,3,16497000,2026-09-30,06/10/2026,2026-10-05, Entregado,Interrapidisimo
+PED-10269,Camila Ramírez,Neiva,cámara web NovaCam HD,1,239000,28/09/2026,2026-10-03,05-10-2026,devuelto,TCC
+PED-10118,Carlos Hernández,Cúcuta,audífonos NovaSound,1,"COP 349,000",16/10/2026,20/10/2026,2026-10-19,ENTREGADO,Coordinadora
+ped10380,Camila García,Pereira,router NovaNet AX3000,1,549000,21/11/2026,26/11/2026,2026-11-27,ENTREGADO,Coordinadora
+ped10286,María Castro,Cali,parlante NovaBoom,1,459000,14-09-2026,2026-09-19,19/09/2026,entregado,TCC
+PED-10397,Valentina Rojas,Santa Marta,router NovaNet AX3000,1,549000,04/09/2026,2026-09-10,09/09/2026,Entregado,Servientrega
+PED-10297,Sofía Castro,Cartagena,cargador rápido NovaPower,1,99000,20/10/2026,26/10/2026,2026-10-25,entregado,Coordinadora
+PED-10374,Valentina Rodríguez,Pasto,celular Nova X7 Ultra,2,"COP 7,598,000",2026-08-24,30/08/2026,2026-08-30,entregado,Servientrega
+PED-10256,Carlos Vargas,Santa Marta,smartwatch NovaFit,2,$1.398.000,2026/08/02,2026-08-06,2026-08-08, Entregado,Coordinadora
+PED-10165,Daniela López,Cúcuta,audífonos NovaSound,2,$698.000,2026-11-09,2026/11/14,2026-11-15, Entregado,Interrapidisimo
+PED-10262,Ana López,Santa Marta,teclado mecánico NovaKeys,2,578000,2026-09-17,2026-09-20,20/09/2026,entregado,Coordinadora
+ped10137,Paula García,Neiva,portátil NovaBook Pro 16,3,"COP 16,497,000",2026-09-28,2026-10-04,2026-10-07,ENTREGADO,Coordinadora
+PED-10155,Felipe Gómez,Cali,audífonos NovaSound,1,349000.00,2026/11/09,11/11/2026,12/11/2026,ENTREGADO,Servientrega
+ped10200,Sofía Ramírez,Neiva,celular Nova X5,2,2598000,2026/11/24,2026-11-27,27/11/2026,ENTREGADO,Coordinadora
+PED-10198,Valentina Castro,Medellín,teclado mecánico NovaKeys,2,"COP 578,000",04-08-2026,2026-08-09,2026/08/11,ENTREGADO,TCC
+PED-10094,Daniela Gómez,Pereira,portátil NovaBook 14,1,2899000,2026-11-06,2026-11-11,13/11/2026,devuelto,Servientrega
+PED-10003,Carlos Moreno,Cúcuta,smartwatch NovaFit,1,"COP 699,000",2026-08-01,05/08/2026,2026-08-06, Entregado,Interrapidisimo
+PED-10233,Valentina Castro,Santa Marta,monitor NovaView 27,1,1199000,07/10/2026,2026-10-09,,CANCELADO,Interrapidisimo
+ped10205,Felipe Gómez,Ibagué,portátil NovaBook 14,1,2899000,2026-09-01,05/09/2026,06/09/2026, Entregado,Coordinadora
+PED-10116,Mateo Jiménez,Bogotá,portátil NovaBook 14,1,$2.899.000,12/10/2026,2026/10/18,20/10/2026,entregado,TCC
+PED-10248,Valentina Jiménez,Cartagena,disco SSD NovaDrive 1TB,1,$429.000,2026/11/21,24/11/2026,27/11/2026,ENTREGADO,Envía
+PED-10251,Mateo Martínez,Bucaramanga,parlante NovaBoom,1,459000,2026-09-19,2026-09-23,2026-09-25,entregado,Coordinadora
+PED-10027,Diego Torres,Bucaramanga,mouse inalámbrico NovaClick,1,119000,30-09-2026,2026-10-03,2026/10/06,entregado,Envía
+PED-10121,Santiago Rojas,Cúcuta,smartwatch NovaFit,2,$1.398.000,2026-09-11,13/09/2026,2026-09-15, Entregado,Interrapidisimo
+PED-10317,Laura Hernández,Neiva,celular Nova X5,1,1299000.00,2026-11-06,2026-11-10,10/11/2026,Entregado,TCC
+PED-10225,María Rodríguez,Cali,audífonos NovaSound,1,349000,2026-08-04,07/08/2026,2026-08-07,entregado,TCC
+PED-10333,Carlos Rojas,Santa Marta,mouse inalámbrico NovaClick,1,119000,25/11/2026,27/11/2026,28/11/2026, Entregado,Coordinadora
+PED-10276,Juan Rojas,Cúcuta,audífonos NovaSound,2,$698.000,28/10/2026,2026-10-31,2026-10-30, Entregado,TCC
+PED-10326,Andrés Rojas,Manizales,parlante NovaBoom,1,459000.00,19/08/2026,22/08/2026,2026-08-24, Entregado,Envía
+PED-10354,Felipe Hernández,Santa Marta,cargador rápido NovaPower,1,$99.000,08/10/2026,2026-10-14,2026-10-15,ENTREGADO,Envía
+PED-10247,Valentina Rodríguez,Bogotá,portátil NovaBook Pro 16,1,5499000,2026-08-02,06/08/2026,2026-08-07, Entregado,Coordinadora
+PED-10250,María Jiménez,Bogotá,teclado mecánico NovaKeys,1,"COP 289,000",2026-11-08,2026-11-13,14/11/2026,ENTREGADO,TCC
+PED-10128,Diego Vargas,Cartagena,teclado mecánico NovaKeys,1,289000,29/11/2026,2026/12/01,2026/12/01,entregado,Servientrega
+PED-10341,Laura García,Cartagena,audífonos NovaSound,1,$349.000,2026-12-03,09/12/2026,2026-12-09,ENTREGADO,Coordinadora
+PED-10108,Diego Castro,Barranquilla,cargador rápido NovaPower,1,99000.00,2026-11-06,10-11-2026,2026-11-10, Entregado,Envía
+PED-10368,Carlos Castro,Cúcuta,parlante NovaBoom,3,1377000,2026-10-22,2026-10-28,2026-10-31,ENTREGADO,Coordinadora
+PED-10134,Daniela Gómez,Cúcuta,tablet NovaTab 11,1,$1.649.000,20/11/2026,26/11/2026,2026-11-28, Entregado,Coordinadora
+PED-10370,Carlos García,Barranquilla,monitor NovaView 27,1,1199000.00,2026/10/25,2026-10-27,27/10/2026,Entregado,Servientrega
+PED-10045,Felipe Martínez,Medellín,router NovaNet AX3000,1,549000.00,18/11/2026,2026/11/20,2026-11-22,entregado,Interrapidisimo
+PED-10379,Daniela Hernández,Neiva,celular Nova X5,1,1299000,04/12/2026,10/12/2026,10/12/2026,Entregado,Coordinadora
+PED-10066,Daniela Jiménez,Bucaramanga,portátil NovaBook Pro 16,3,$16.497.000,18/08/2026,20/08/2026,2026/08/22,ENTREGADO,Envía
+PED-10086,Diego López,Santa Marta,tablet NovaTab 11,1,1649000,29/10/2026,2026-11-02,2026-11-02,Entregado,Coordinadora
+PED-10243,Luis García,Bucaramanga,celular Nova X7 Ultra,1,3799000,2026-11-24,29/11/2026,2026-12-02, Entregado,Envía
+PED-10187,Luis López,Bogotá,monitor NovaView 27,1,1199000,2026-09-21,2026-09-27,2026-09-29, Entregado,Interrapidisimo
+PED-10160,Andrés López,Santa Marta,celular Nova X7 Ultra,1,3799000.00,2026-10-03,2026-10-05,08/10/2026,entregado,TCC
+PED-10013,Luis Jiménez,Medellín,cargador rápido NovaPower,1,99000,2026/12/03,2026-12-09,2026-12-09,entregado,Coordinadora
+PED-10036,Sofía Martínez,Manizales,parlante NovaBoom,2,918000,2026-11-28,2026-12-03,2026-12-02, Entregado,TCC
+PED-10029,Carlos Rodríguez,Pasto,mouse inalámbrico NovaClick,3,$357.000,2026-10-28,2026-11-03,06/11/2026,entregado,Interrapidisimo
+PED-10171,Mateo Rodríguez,Bucaramanga,celular Nova X7 Ultra,1,3799000,2026-11-23,2026-11-27,29/11/2026,Entregado,Envía
+PED-10143,Paula Torres,Cali,portátil NovaBook Pro 16,1,5499000,2026-11-06,2026/11/10,2026-11-12,Entregado,Interrapidisimo
+PED-10365,Paula Vargas,Pereira,disco SSD NovaDrive 1TB,1,$429.000,2026-10-11,2026-10-17,2026/10/18,entregado,TCC
+PED-10281,Andrés López,Medellín,audífonos NovaSound,1,349000,01-11-2026,06/11/2026,2026-11-06,entregado,Envía
+PED-10222,Felipe Rodríguez,Manizales,audífonos NovaSound,1,349000,07-11-2026,09-11-2026,12/11/2026,entregado,TCC
+PED-10096,Mateo Vargas,Barranquilla,parlante NovaBoom,1,459000,17/08/2026,2026-08-20,2026-08-19,Entregado,TCC
+PED-10052,Diego Martínez,Cúcuta,audífonos NovaSound,1,349000,13/10/2026,2026-10-17,,cancelado,Interrapidisimo
+PED-10241,Carlos López,Medellín,portátil NovaBook 14,1,$2.899.000,29/09/2026,2026-10-01,04/10/2026,Entregado,Interrapidisimo
+PED-10394,Carlos Rodríguez,Ibagué,celular Nova X5,1,1299000,2026-11-20,25-11-2026,27/11/2026,devuelto,Interrapidisimo
+PED-10315,Juan Gómez,Bucaramanga,audífonos NovaSound,1,349000,2026-08-05,2026-08-10,2026-08-12,ENTREGADO,TCC
+PED-10179,Carlos Castro,Bogotá,monitor NovaView 27,1,$1.199.000,27/10/2026,2026-10-29,2026-10-28,Entregado,Coordinadora
+PED-10042,Sofía Rodríguez,Cúcuta,celular Nova X5,1,1299000,2026-11-17,22/11/2026,22-11-2026,devuelto,Coordinadora
+PED-10321,Camila Castro,Bogotá,portátil NovaBook Pro 16,1,5499000.00,2026-12-06,2026-12-10,10/12/2026,entregado,Coordinadora
+PED-10207,María Torres,Cúcuta,celular Nova X5,1,1299000,2026-11-10,2026-11-12,,CANCELADO,Envía
+PED-10283,Valentina Torres,Cali,monitor NovaView 27,1,1199000,2026-10-20,26/10/2026,2026-10-27,ENTREGADO,TCC
+PED-10255,Diego Gómez,Santa Marta,celular Nova X5,1,$1.299.000,26/10/2026,31/10/2026,2026-10-30, Entregado,TCC
+PED-10342,María Jiménez,Bogotá,celular Nova X7 Ultra,2,"COP 7,598,000",2026-10-28,2026-10-30,2026-10-31,ENTREGADO,Envía
+PED-10005,Daniela Hernández,Bucaramanga,router NovaNet AX3000,1,549000,2026-11-13,2026/11/17,16/11/2026,entregado,Envía
+PED-10257,Paula Castro,Medellín,portátil NovaBook Pro 16,1,5499000,13/11/2026,2026-11-19,2026-11-21,DEVUELTO,TCC
+PED-10369,Daniela Moreno,Ibagué,cargador rápido NovaPower,1,99000.00,30/08/2026,01/09/2026,,cancelado,Interrapidisimo
+PED-10101,Diego Castro,Santa Marta,celular Nova X7 Ultra,1,3799000,26/11/2026,2026-11-30,2026-11-29, Entregado,Envía
+PED-10227,María Rodríguez,Barranquilla,smartwatch NovaFit,1,$699.000,04-11-2026,2026-11-10,10/11/2026, Entregado,Coordinadora
+PED-10352,Camila Torres,Bogotá,disco SSD NovaDrive 1TB,1,429000,2026-10-15,19/10/2026,2026-10-22,ENTREGADO,Coordinadora
+PED-10214,Sofía Ramírez,Barranquilla,parlante NovaBoom,1,459000,2026-08-31,2026/09/03,2026-09-05,Entregado,Interrapidisimo
+PED-10172,Luis Moreno,Bucaramanga,audífonos NovaSound,1,349000,2026-09-01,2026/09/07,2026-09-08,Devuelto,Interrapidisimo
+PED-10099,Mateo Rojas,Bucaramanga,portátil NovaBook Pro 16,1,$5.499.000,2026-11-25,2026-11-30,,RETRASADO,Servientrega
+PED-10293,Mateo Ortiz,Manizales,tablet NovaTab 11,1,1649000,21/11/2026,2026-11-23,2026-11-22,ENTREGADO,Interrapidisimo
+PED-10216,Juan Hernández,Cúcuta,tablet NovaTab 11,1,$1.649.000,2026-11-13,17/11/2026,2026-11-19, Entregado,Interrapidisimo
+PED-10062,Laura García,Cali,portátil NovaBook 14,3,8697000,2026-11-28,2026-12-02,2026-12-03, Entregado,Interrapidisimo
+PED-10048,Camila Moreno,Cúcuta,celular Nova X5,1,$1.299.000,2026-08-15,19/08/2026,2026/08/22, Entregado,Envía
+PED-10033,Mateo Moreno,Bogotá,tablet NovaTab 11,1,1649000,2026/09/04,2026-09-06,2026-09-06,DEVUELTO,Coordinadora
+PED-10268,Ana Castro,Bogotá,parlante NovaBoom,1,$459.000,2026-09-19,2026/09/24,2026-09-24,entregado,Coordinadora
+PED-10201,Felipe Jiménez,Medellín,portátil NovaBook 14,1,2899000,18/08/2026,20/08/2026,2026-08-19, Entregado,Interrapidisimo
+PED-10367,Felipe Moreno,Cúcuta,celular Nova X7 Ultra,1,"COP 3,799,000",2026-08-22,2026-08-24,24-08-2026,Entregado,Interrapidisimo
+PED-10028,Mateo López,Medellín,cámara web NovaCam HD,1,$239.000,2026-11-02,06-11-2026,09/11/2026,Entregado,Servientrega
+PED-10323,Mateo García,Medellín,audífonos NovaSound,1,$349.000,2026/09/08,2026/09/13,2026-09-13,Entregado,Interrapidisimo
+PED-10231,Paula Moreno,Barranquilla,disco SSD NovaDrive 1TB,3,1287000,2026-08-22,2026-08-28,2026-08-27,ENTREGADO,TCC
+PED-10261,Santiago Gómez,Cali,mouse inalámbrico NovaClick,1,119000,2026-10-19,22/10/2026,2026-10-22,ENTREGADO,Envía
+PED-10289,Valentina Martínez,Barranquilla,parlante NovaBoom,1,$459.000,05/10/2026,2026-10-11,2026-10-12, Entregado,Envía
+PED-10163,Camila Moreno,Medellín,teclado mecánico NovaKeys,1,289000.00,2026/08/28,03-09-2026,2026/09/05,Entregado,Interrapidisimo
+PED-10350,Valentina Ramírez,Manizales,celular Nova X5,1,1299000,2026-09-02,2026/09/06,2026-09-09, Entregado,Coordinadora
+PED-10139,Sofía Rodríguez,Pasto,portátil NovaBook Pro 16,1,5499000,2026-08-28,2026/09/03,06-09-2026,entregado,Interrapidisimo
+PED-10063,Ana Martínez,medellín ,router NovaNet AX3000,1,$549.000,13/10/2026,19/10/2026,2026-10-18,Entregado,TCC
+PED-10136,María Gómez,Manizales,monitor NovaView 27,1,1199000,10-11-2026,15/11/2026,2026-11-15, Entregado,Envía
+PED-10129,Carlos López,Cali,audífonos NovaSound,1,349000,2026-09-06,2026-09-10,2026-09-12,entregado,Envía
+PED-10009,Ana Gómez,Barranquilla,parlante NovaBoom,1,459000,2026-08-08,2026-08-13,2026/08/16,devuelto,Interrapidisimo
+PED-10065,Paula Ortiz,Cali,cámara web NovaCam HD,1,$239.000,2026-11-19,2026-11-22,25/11/2026, Entregado,Interrapidisimo
+ped10301,Paula López,Bogotá,cargador rápido NovaPower,1,99000,07-12-2026,2026-12-11,,EN TRANSITO,Interrapidisimo
+PED-10015,Ana Gómez,Cúcuta,celular Nova X5,1,1299000,2026-08-29,2026-08-31,,Cancelado,Envía
+PED-10157,Juan Moreno,Pasto,celular Nova X7 Ultra,1,3799000,2026-10-24,2026-10-29,2026/11/01,Entregado,Coordinadora
+PED-10041,Juan Hernández,Cartagena,router NovaNet AX3000,1,549000,2026/08/24,2026-08-28,31-08-2026,ENTREGADO,Envía
+PED-10378,Sofía Rojas,Barranquilla,portátil NovaBook 14,1,2899000,2026-11-14,2026-11-20,19/11/2026,entregado,Servientrega
+PED-10334,Laura Castro,Ibagué,smartwatch NovaFit,1,699000.00,05-10-2026,2026-10-08,2026-10-07, Entregado,Coordinadora
+PED-10217,Camila Torres,Bogotá,tablet NovaTab 11,1,1649000.00,2026-08-23,2026-08-26,2026-08-25,entregado,Coordinadora
+PED-10280,Camila Moreno,Bogotá,portátil NovaBook 14,1,$2.899.000,22-08-2026,2026-08-25,28-08-2026,ENTREGADO,Interrapidisimo
+PED-10356,Santiago Vargas,Cali,teclado mecánico NovaKeys,3,867000,2026-08-07,11-08-2026,2026-08-13,ENTREGADO,Coordinadora
+PED-10237,Felipe Vargas,Medellín,parlante NovaBoom,1,459000.00,2026-08-26,2026-08-30,2026-08-31,entregado,Interrapidisimo
+ped10208,Carlos Vargas,Medellín,mouse inalámbrico NovaClick,2,238000,2026-10-26,29-10-2026,2026-10-31,Entregado,Interrapidisimo
+PED-10213,Valentina Rodríguez,Barranquilla,celular Nova X5,1,1299000,2026/10/14,20/10/2026,21-10-2026,ENTREGADO,TCC
+PED-10296,Mateo Ramírez,Santa Marta,router NovaNet AX3000,1,$549.000,2026-11-21,24-11-2026,2026-11-27,DEVUELTO,TCC
+PED-10376,Ana Vargas,Barranquilla,tablet NovaTab 11,1,$1.649.000,2026-08-26,2026-08-28,,CANCELADO,Interrapidisimo
+PED-10252,Mateo Rodríguez,Cúcuta,mouse inalámbrico NovaClick,1,119000.00,28/10/2026,2026-11-03,,Cancelado,Servientrega
+PED-10034,Luis Torres,Pasto,audífonos NovaSound,1,$349.000,2026-11-29,2026-12-02,,en transito,Servientrega
+PED-10377,Sofía Rojas,Cartagena,tablet NovaTab 11,2,3298000.00,20-09-2026,2026-09-26,2026-09-29,Entregado,Coordinadora
+PED-10304,Ana Jiménez,Barranquilla,portátil NovaBook 14,1,2899000.00,08-12-2026,2026-12-12,,enviado,TCC
+PED-10270,Luis Torres,Manizales,smartwatch NovaFit,1,699000.00,2026/10/12,2026-10-15,2026-10-18,ENTREGADO,Envía
+ped10202,Luis López,Cúcuta,tablet NovaTab 11,1,1649000.00,2026-10-14,2026-10-17,2026-10-18,ENTREGADO,TCC
+PED-10162,Luis Rodríguez,Cartagena,teclado mecánico NovaKeys,1,289000,2026-10-29,01/11/2026,02/11/2026,ENTREGADO,Envía
+ped10044,Valentina García,Santa Marta,parlante NovaBoom,2,$918.000,2026-08-22,2026/08/28,,Cancelado,Servientrega
+PED-10218,Carlos Jiménez,bucaramanga ,parlante NovaBoom,1,459000,2026/12/06,08/12/2026,,en transito,Envía
+PED-10191,Carlos Gómez,Cúcuta,teclado mecánico NovaKeys,1,"COP 289,000",2026-11-29,2026-12-01,,En tránsito,Coordinadora
+PED-10310,Camila García,Neiva,teclado mecánico NovaKeys,1,"COP 289,000",2026-09-27,2026-10-03,2026-10-03,Entregado,Coordinadora
+PED-10260,Paula Gómez,Cartagena,portátil NovaBook Pro 16,2,10998000.00,2026-11-03,2026/11/05,2026-11-08,entregado,Interrapidisimo
+PED-10106,Mateo Moreno,Pereira,cargador rápido NovaPower,1,$99.000,2026-10-19,2026-10-24,2026-10-27, Entregado,Envía
+ped10054,Paula Torres,Barranquilla,router NovaNet AX3000,1,549000,26-11-2026,2026-11-28,2026-11-30,entregado,Envía
+PED-10002,Mateo López,Bogotá,portátil NovaBook Pro 16,1,$5.499.000,26/11/2026,2026-11-29,,Retrasado,Interrapidisimo
+PED-10050,Andrés López,Medellín,smartwatch NovaFit,1,699000,2026-10-12,2026-10-17,20/10/2026,ENTREGADO,TCC
+ped10081,Felipe Torres,Neiva,cargador rápido NovaPower,1,99000,2026/10/22,26-10-2026,2026-10-29,entregado,Coordinadora
+PED-10206,Laura Hernández,Ibagué,celular Nova X5,1,1299000,2026-11-15,2026/11/19,2026-11-19,entregado,TCC
+PED-10035,Felipe Jiménez,Medellín,smartwatch NovaFit,1,699000.00,2026-08-24,2026-08-30,2026-09-02,Entregado,Coordinadora
+PED-10264,Camila Ramírez,Medellín,router NovaNet AX3000,1,549000,2026-08-20,2026-08-26,2026-08-29,Entregado,Coordinadora
+PED-10092,Paula Rojas,Cartagena,router NovaNet AX3000,1,549000,2026/08/02,2026/08/07,08/08/2026,ENTREGADO,Servientrega
+ped10340,María Ramírez,Pereira,router NovaNet AX3000,1,549000,2026-09-23,2026-09-27,2026-09-28, Entregado,Envía
+PED-10053,Camila Gómez,Medellín,celular Nova X5,1,1299000,04/08/2026,2026/08/09,09/08/2026, Entregado,Servientrega
+PED-10346,Juan Ortiz,Neiva,portátil NovaBook 14,2,5798000,2026/12/09,12/12/2026,,en preparacion,
+PED-10265,María Gómez,Ibagué,tablet NovaTab 11,1,$1.649.000,2026-10-29,2026-11-03,2026-11-03,ENTREGADO,Interrapidisimo
+PED-10242,Santiago Martínez,Pasto,audífonos NovaSound,1,349000,2026-09-29,2026/10/01,02/10/2026,Entregado,Servientrega
+PED-10014,Daniela Rodríguez,Neiva,parlante NovaBoom,1,459000.00,14/08/2026,2026-08-18,2026/08/19,ENTREGADO,Envía
+PED-10316,Carlos Castro,Cúcuta,smartwatch NovaFit,1,699000,2026-09-04,2026-09-10,2026-09-12,ENTREGADO,TCC
+PED-10089,María Rodríguez,Santa Marta,router NovaNet AX3000,1,$549.000,2026-10-10,2026-10-14,2026-10-15, Entregado,Coordinadora
+PED-10274,Sofía Torres,Santa Marta,monitor NovaView 27,2,2398000,2026/09/15,20-09-2026,2026-09-23,Entregado,Interrapidisimo
+PED-10167,Andrés Vargas,Pereira,parlante NovaBoom,1,459000,2026-10-19,2026/10/25,28/10/2026,entregado,Coordinadora
+PED-10329,Daniela Torres,Barranquilla,monitor NovaView 27,1,$1.199.000,2026-10-12,2026/10/14,2026-10-14,devuelto,Servientrega
+ped10085,María López,Cúcuta,cámara web NovaCam HD,1,239000.00,2026-10-19,2026/10/23,25/10/2026,Entregado,Servientrega
+PED-10135,Camila Moreno,Cúcuta,mouse inalámbrico NovaClick,1,119000,2026-11-01,2026-11-04,2026-11-07,ENTREGADO,Servientrega
+ped10307,Luis Gómez,bucaramanga ,router NovaNet AX3000,1,$549.000,2026/11/03,2026-11-08,2026/11/10,entregado,Interrapidisimo
+PED-10396,Felipe Rodríguez,Pasto,parlante NovaBoom,1,$459.000,12/11/2026,2026-11-17,2026-11-17,Entregado,Interrapidisimo
+PED-10320,Carlos Rodríguez,cartagena ,cámara web NovaCam HD,3,717000,2026-08-23,2026/08/28,2026/08/27, Entregado,Servientrega
+PED-10244,Sofía Vargas,Pereira,cargador rápido NovaPower,2,198000,08/11/2026,10/11/2026,2026-11-12,Entregado,TCC
+PED-10055,Ana Ramírez,Cúcuta,monitor NovaView 27,2,2398000.00,2026-10-28,2026-11-03,2026-11-04, Entregado,Servientrega
+PED-10364,Felipe Moreno,Cúcuta,cargador rápido NovaPower,1,99000.00,16/08/2026,2026-08-19,22/08/2026, Entregado,TCC
+PED-10051,Felipe López,Bogotá,router NovaNet AX3000,1,$549.000,2026-11-07,2026-11-10,13/11/2026,Entregado,Servientrega
+PED-10175,Camila Gómez,Medellín,celular Nova X7 Ultra,1,3799000,2026-08-20,2026-08-24,2026-08-24,DEVUELTO,Servientrega
+PED-10190,Ana Ortiz,Neiva,disco SSD NovaDrive 1TB,1,$429.000,17/08/2026,22/08/2026,23/08/2026,entregado,Interrapidisimo
+PED-10127,Camila Moreno,Ibagué,smartwatch NovaFit,1,699000,2026-11-15,2026-11-21,2026-11-22, Entregado,TCC
+PED-10188,Daniela García,Santa Marta,audífonos NovaSound,1,349000,23/09/2026,2026-09-27,2026-09-28,entregado,TCC
+PED-10170,Carlos López,Santa Marta,cámara web NovaCam HD,1,239000,28/10/2026,2026-11-03,2026-11-06, Entregado,Interrapidisimo
+ped10059,Mateo López,Neiva,audífonos NovaSound,1,349000,2026-12-01,2026-12-03,2026-12-02,entregado,TCC
+ped10049,Sofía Torres,Santa Marta,portátil NovaBook Pro 16,1,"COP 5,499,000",2026-09-16,2026-09-20,2026-09-23,entregado,Coordinadora
+PED-10345,Diego Rojas,Medellín,celular Nova X5,2,"COP 2,598,000",2026/11/09,12/11/2026,12/11/2026,Entregado,Coordinadora
+PED-10236,Carlos Jiménez,Cúcuta,router NovaNet AX3000,1,"COP 549,000",2026-10-12,2026/10/16,18/10/2026,entregado,TCC
+PED-10253,Diego Vargas,Cali,celular Nova X5,1,1299000.00,2026-10-04,07/10/2026,2026-10-07,entregado,Coordinadora
+PED-10022,Ana García,Bucaramanga,monitor NovaView 27,1,1199000,2026-08-28,2026-09-02,,cancelado,Interrapidisimo
+ped10314,Felipe Ramírez,Medellín,smartwatch NovaFit,1,699000,06/08/2026,2026-08-10,2026-08-12,entregado,Servientrega
+PED-10161,Sofía Ramírez,Bogotá,monitor NovaView 27,1,$1.199.000,22-11-2026,2026/11/26,2026-11-27,Entregado,Interrapidisimo
+PED-10277,Mateo Ortiz,Santa Marta,cámara web NovaCam HD,1,239000,2026-11-18,22/11/2026,,cancelado,TCC
+PED-10192,Andrés Rodríguez,Pereira,smartwatch NovaFit,1,$699.000,2026-09-15,2026-09-17,2026-09-17,ENTREGADO,Servientrega
+PED-10386,Carlos Ortiz,Pereira,smartwatch NovaFit,1,699000,2026/11/16,22/11/2026,2026-11-21,entregado,Envía
+PED-10294,Valentina Rojas,Bogotá,monitor NovaView 27,1,1199000.00,2026-11-18,2026/11/21,2026-11-22,ENTREGADO,TCC
+PED-10344,Ana Hernández,Pasto,mouse inalámbrico NovaClick,1,119000,2026-10-07,2026-10-12,2026-10-15,entregado,Coordinadora
+PED-10258,Paula Vargas,Medellín,portátil NovaBook Pro 16,1,$5.499.000,2026-10-16,19/10/2026,2026-10-22,entregado,Envía
+PED-10309,Ana Vargas,Manizales,parlante NovaBoom,1,459000.00,2026-09-27,2026-09-29,30/09/2026,Entregado,TCC
+PED-10150,Juan Jiménez,Medellín,parlante NovaBoom,1,459000,2026-11-25,2026-11-28,,Transito,Coordinadora
+PED-10131,Valentina Vargas,Cúcuta,audífonos NovaSound,1,"COP 349,000",2026-09-15,18-09-2026,,Cancelado,Servientrega
+PED-10152,Felipe Rojas,Pasto,parlante NovaBoom,1,459000,2026-09-18,2026/09/20,2026-09-20,ENTREGADO,Interrapidisimo
+PED-10360,Daniela Ortiz,Santa Marta,router NovaNet AX3000,1,$549.000,2026-11-01,2026-11-06,2026-11-09,Entregado,Coordinadora
+PED-10100,Sofía Jiménez,Santa Marta,celular Nova X7 Ultra,1,$3.799.000,2026-10-25,2026-10-28,2026-10-31,Entregado,TCC
+PED-10373,Santiago Moreno,Neiva,mouse inalámbrico NovaClick,2,238000,2026/10/09,2026-10-13,2026-10-14,ENTREGADO,Envía
+PED-10088,Carlos Castro,Cali,portátil NovaBook 14,1,"COP 2,899,000",2026-08-13,19-08-2026,20/08/2026,ENTREGADO,TCC
+PED-10331,Diego Ramírez,Barranquilla,tablet NovaTab 11,1,1649000,2026-09-10,2026-09-16,17/09/2026,Entregado,Envía
+PED-10215,Valentina Jiménez,Cúcuta,celular Nova X7 Ultra,1,3799000,2026-10-23,26/10/2026,2026-10-26,entregado,Interrapidisimo
+PED-10122,Ana Rojas,Cúcuta,cámara web NovaCam HD,1,$239.000,2026-09-04,2026-09-06,2026-09-05,Entregado,Interrapidisimo
+PED-10362,Felipe Jiménez,Cúcuta,mouse inalámbrico NovaClick,1,119000,2026-10-23,2026/10/26,2026-10-25,entregado,Coordinadora
+PED-10021,Felipe García,Cali,audífonos NovaSound,1,$349.000,05/10/2026,2026-10-09,2026-10-12,ENTREGADO,Coordinadora
+PED-10189,Santiago López,Barranquilla,cargador rápido NovaPower,1,"COP 99,000",17/11/2026,2026/11/23,2026-11-26,Entregado,Interrapidisimo
+PED-10072,María Rodríguez,Bucaramanga,portátil NovaBook 14,1,$2.899.000,2026-08-20,24/08/2026,26/08/2026,entregado,Servientrega
+PED-10107,Juan García,Medellín,tablet NovaTab 11,1,1649000,2026-08-21,2026-08-24,2026/08/24, Entregado,Envía
+PED-10271,Andrés García,Pasto,tablet NovaTab 11,1,1649000,2026-11-04,09/11/2026,,CANCELADO,TCC
+PED-10349,Paula Castro,Santa Marta,smartwatch NovaFit,1,699000.00,2026-08-06,2026-08-10,09/08/2026,entregado,Servientrega
+PED-10103,Santiago Rodríguez,Bucaramanga,router NovaNet AX3000,1,549000,2026-09-19,2026-09-24,23/09/2026,ENTREGADO,TCC
